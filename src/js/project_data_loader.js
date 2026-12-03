@@ -86,7 +86,19 @@ const projects_data = {
         info_insight: "The results showed that all five architectures maintained over 95% classification accuracy after quantization, with relatively small changes from their original performance. MobileNetV2, for example, retained 96.86% accuracy compared to its original 97.13%, a drop of only 0.27 percentage points. The block-wise experiments revealed something more interesting: different blocks responded very differently to quantization, and some exhibited noticeable behavioral changes despite almost no loss in accuracy. For instance, quantizing block 4 produced no change in overall accuracy, yet its confusion-matrix difference score was 0.142. Block 1 was identified as the most sensitive, producing the largest degradation when quantized. The behavioral difference and accuracy difference showed positive correlations of 0.71 during individual block analysis and approximately 0.77 during selective quantization. These findings demonstrated that accuracy and prediction behavior are related but not interchangeable, and that examining both provides a more informative way to evaluate quantization sensitivity.",
 
         info_tech_stack: "I used Python and PyTorch to fine-tune the CNN architectures and implement symmetric INT8 weight-only quantization. TorchVision provided the pretrained models and image transformations, while NumPy and Scikit-learn were used for numerical operations, confusion-matrix analysis, and evaluation metrics. I used Matplotlib to visualize the quantization results, compare model performance, and analyze the sensitivity of individual convolutional blocks."
-    }
+    },
+    spam_detect: {
+    project_name: "SMS Spam Detection Using TF-IDF and PyTorch",
+    youtube_link: "https://youtu.be/1O0f-7fhKdk",
+    github_link: "https://github.com/antor-morsalin/SMS-Spam-Detection-With-NLP-and-MLP",
+    embed_link: "https://www.youtube.com/embed/1O0f-7fhKdk",
+
+    info_intro: "In this project, I implemented an end-to-end natural language processing pipeline to classify SMS messages as spam or ham. I performed text cleaning, word tokenization, stopword removal and Snowball stemming before converting the processed text into numerical vectors using TF-IDF. To prevent data leakage, I fitted the vectorizer only on the training dataset and used the learned vocabulary and IDF weights to transform the test dataset. I then developed and trained a lightweight neural network with 94,921 trainable parameters.",
+
+    info_insight: "The primary goal of this project was to gain practical insight into how textual information can be represented numerically and used for classification. I explored how TF-IDF generates fixed-length vectors, how sparse matrices efficiently represent high-dimensional textual data, and how a relatively small neural network can perform effectively on a text classification task. The model achieved 98.45% accuracy, 98.32% precision, 89.31% recall and a 93.60% F1 score on the test dataset, while maintaining fewer than 100,000 trainable parameters.",
+
+    info_tech_stack: "I used Python and Pandas for data loading and preprocessing, NLTK for tokenization, stopword removal and Snowball stemming, Scikit-learn for label encoding, stratified train-test splitting, TF-IDF vectorization and performance evaluation, PyTorch for developing and training the neural network, and Matplotlib for visualizing the results."
+},
 
 }
 
